@@ -1,0 +1,77 @@
+.container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin: 0;
+  gap: 40px;
+  text-align: center;
+}
+
+p {
+  font-weight: 700;
+}
+
+.follow {
+  border: none;
+  border-radius: 8px;
+  background-color: rgb(0, 120, 220);
+  color: white;
+  padding: 5px 10px;
+  margin-bottom: 5px;
+  cursor: pointer;
+}
+
+.follow:hover {
+  transform: scale(1.2);
+}
+
+img {
+  border-radius: 50px;
+}
+
+.card1 {
+  transition: box-shadow 0.3s ease;
+}
+
+.card1:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.card2 {
+  transition: box-shadow 0.3s ease;
+}
+
+.card2:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.card3 {
+  transition: box-shadow 0.3s ease;
+}
+
+.card3:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.card4 {
+  transition: box-shadow 0.3s ease;
+}
+
+.card4:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.card5 {
+  transition: box-shadow 0.3s ease;
+}
+
+.card5:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.card6 {
+  transition: box-shadow 0.3s ease;
+}
+
+.card6:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
